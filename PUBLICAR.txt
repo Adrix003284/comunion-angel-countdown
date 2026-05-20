@@ -1,0 +1,25 @@
+PUBLICAR LA CUENTA ATRAS EN GITHUB PAGES
+========================================
+
+PASO 0 - Imagen del cartel
+  Debe estar en: assets\invitacion_angel_one_piece.jpeg
+  (Ya copiada desde el Escritorio. Si cambias el cartel, vuelve a copiarla.)
+
+PASO 1 - Probar en local
+    python -m http.server 8080
+  Abre: http://localhost:8080
+
+PASO 2 - Subir a GitHub
+  Crear repo: comunion-angel-countdown (sin README)
+  git init
+  git add .
+  git commit -m "Cuenta atrás Comunión de Ángel"
+  git remote add origin https://github.com/TU_USUARIO/comunion-angel-countdown.git
+  git branch -M main
+  git push -u origin main
+
+PASO 3 - GitHub Pages
+  Settings > Pages > Branch main > / (root) > Save
+  Enlace: https://TU_USUARIO.github.io/comunion-angel-countdown/
+
+Evento: 24 mayo 2026, 12:30 hora España (Madrid)
